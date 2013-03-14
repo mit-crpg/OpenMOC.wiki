@@ -70,7 +70,7 @@ If for some reason you are unable to compile and run OpenMOC after installing li
 Install Silo from package manager using the following command in the console:  
   
 ```sh
-$ sudo apt-get install libsilo-dev libsilo0 libsilo-bin  
+$ sudo apt-get install libsilo-dev libsiloh5-0 libsilo-bin  
 ```  
   
     
