@@ -9,5 +9,3 @@
 [[Plotting Your Output]]  
 
 [[Using VisIt/Silo]]  
-
-[[CMFD Acceleration]]
