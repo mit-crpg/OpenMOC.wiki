@@ -22,4 +22,4 @@ Now that you are familiar with XML syntax, try creating your own geometry and ma
     
 [[Create Geometry Input Files]]  
   
-[[Create Material Input Files]] 
+[[Create Materials Input Files]] 
