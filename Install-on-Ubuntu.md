@@ -61,7 +61,7 @@ $ sudo apt-get install libmagick++4 libmagickwand4 libmagickcore4 libmagick++2 l
 If you installed Image Magick before installing any one of these, you will need to uninstall imagemagick using the command below and then reinstall.  
   
 ```sh  
-$ sudo apt-get remove imagemagick libmagickwand3 libmagickcore3  
+$ sudo apt-get remove libmagick++4 libmagickwand4 libmagickcore4 libmagick++2 libmagickwand2 libmagickcore2 libmagick++-dev  
 ```  
 
 If for some reason you are unable to compile and run OpenMOC after installing libtiff, libpng, libjpeg and ImageMagick from package manager using the instructions above, please try following the instructions given for installing each of these from source described in detail at [[Install on Mac OSX]]  
