@@ -55,7 +55,7 @@ $ sudo apt-get install libjpeg8
 It is important to install libtiff, libpng and libjpeg before you configure Image Magick. Install ImageMagick from package manager using the following command in the console:  
   
 ```sh
-$ sudo apt-get install imagemagick libmagickwand3 libmagickcore3
+$ sudo apt-get install libmagick++4 libmagickwand4 libmagickcore4 libmagick++2 libmagickwand2 libmagickcore2 libmagick++-dev
 ```  
   
 If you installed Image Magick before installing any one of these, you will need to uninstall imagemagick using the command below and then reinstall.  
