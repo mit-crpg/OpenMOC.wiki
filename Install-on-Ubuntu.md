@@ -25,8 +25,8 @@ To install the expat xml parsing package on Ubuntu, type the following commands 
 ```sh
 $ sudo apt-get update  
 $ sudo apt-get upgrade  
-$ sudo apt-get install expat  
-$ sudo apt-get install libexpat-dev  
+$ sudo apt-get install expat1  
+$ sudo apt-get install libexpat1-dev  
 ```  
   
   
